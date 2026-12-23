@@ -480,6 +480,14 @@ Essa experiência envolveu:
 
 # 📌 Projetos & Laboratórios
 
+## 🗂️ Central de Produtividade
+
+Dashboard responsivo para organizar tarefas, projetos, rotinas, hábitos e oportunidades profissionais. Integra frontend estático, Supabase/PostgreSQL, autenticação, RLS, RPC para edição de tarefas e CI/CD com GitHub Actions. O modo público utiliza somente dados fictícios.
+
+- **Stack:** JavaScript, Supabase, PostgreSQL, Node.js, GitHub Actions e Playwright.
+- [Demonstração online](https://coldrenatinho.github.io/dashboard-produtividade/) · [Código-fonte](https://github.com/coldrenatinho/dashboard-produtividade) · [Portfólio profissional](https://renato-araujo-infra-devops.coldrenatinho.chatgpt.site/)
+
+
 ## ☁️ AWS + Docker + Traefik + CI/CD
 
 Ambiente de estudos para explorar infraestrutura cloud moderna utilizando:
